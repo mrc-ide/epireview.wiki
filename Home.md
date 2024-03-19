@@ -1,1 +1,2 @@
-This wiki holds information helpful to understand the different data files and how data has been extracted from the literature for the priority pathogen systematic review. The pages are split around the various extracted files for each pathogen (article file including quality assessment, parameter file, outbreak file and model file). 
+
+Please refer to the [Priority Pathogens wiki](https://github.com/mrc-ide/priority-pathogens/wiki) for information on the extraction process.
